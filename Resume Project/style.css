@@ -1,0 +1,83 @@
+
+/* Introduction to CSS */
+
+/* Universal Selector */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Element Selector */
+
+body {
+    background-color: lightblue;
+    color: black;
+    font-family: Arial;
+}
+
+/* Class Selector */
+
+.resume {
+    background-color: white;
+    margin: 30px;
+    padding: 25px;
+    border: 2px solid navy;
+}
+
+/* ID Selector */
+
+#name {
+    color: navy;
+    font-size: 35px;
+    text-align: center;
+}
+
+/* Element Selectors */
+
+h2 {
+    color: blue;
+    font-size: 24px;
+    margin: 15px;
+}
+
+h3 {
+    color: darkblue;
+}
+
+p {
+    margin: 10px;
+}
+
+/* Table Styling */
+
+table {
+    width: 100%;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: navy;
+    color: white;
+}
+
+/* List Styling */
+
+ul {
+    margin: 20px;
+}
+
+/* Form Styling */
+
+input, textarea {
+    border: 1px solid gray;
+    padding: 8px;
+    margin: 5px;
+}
